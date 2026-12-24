@@ -42,5 +42,5 @@ def predict():
     prediction = model.predict(input_data)
 
     return jsonify({'prediction': prediction[0]})
-
-app.run(debug=True)
+if __name__ == '__main__':
+    app.run(debug=True)
