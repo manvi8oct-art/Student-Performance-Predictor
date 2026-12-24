@@ -2,6 +2,9 @@
 
 A beginner-friendly Machine Learning project that predicts student performance categories using study hours, attendance percentage, and previous grades.
 
+LIVE LINK- 
+https://student-performance-predictor-lz11.onrender.com/
+
 ## About the Project
 
 The Student Performance Predictor uses a **Decision Tree Classifier** to predict whether a student's performance is likely to be:
